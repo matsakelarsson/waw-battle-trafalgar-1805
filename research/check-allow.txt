@@ -1,0 +1,3 @@
+# Findings of tools/check-tracks.mjs this battle means (one per line, as printed after "allow:"),
+# each with the note it is drawn from (research/notes/).
+allies: fr es  # the Combined Fleet

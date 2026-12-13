@@ -1,0 +1,230 @@
+id: trafalgar-1805
+name: Battle of Trafalgar
+war: napoleonic-wars
+step: 3
+start: 1805-10-21T05:45
+end: 1805-10-21T19:00
+utc_offset: "-00:09"   # local apparent time at the battle (notes/time-of-day.md 6)
+view:
+  center: [-6.2700, 36.1700]
+  size_km: [62, 40]
+sides:
+  - { id: gb, name: British fleet, ink: red, polities: [united-kingdom] }
+  - { id: fr, name: French fleet, ink: navy, polities: [france] }
+  - { id: es, name: Spanish fleet, ink: orange, polities: [spain] }
+terrain:
+  relief:
+    base_smoothing_m: 150
+    exaggeration: 2
+    contour_interval_m: 50
+    resolution_m: 40
+    margin: [0.08, 0.1]
+    exclude:
+@@EXCLUDES@@
+  ground:
+    default: { kind: heath, text: "The coast of Andalusia between Conil and Cape Trafalgar: low cliffs, dunes and sandy heath with scrub and pine, grazing and grain fields round the towns. Seen by the fleets only as a line of hills to the east.", source: "research/notes/topography.md 2, 4" }
+    areas:
+@@AREAS@@
+  features:
+@@FEATURES@@
+
+units:
+@@UNITS@@
+
+people:
+@@PEOPLE@@
+
+moments:
+  # Each moment names the notes it is written from (research/notes/: chronology.md B12, forces.md, …).
+  - t: 1805-10-21T05:45   # chronology B1-B5; forces 1; positions 1-2; time-of-day 6
+    title: Ten miles apart
+    view: { center: [-6.3200, 36.1100], size_km: [54, 34] }
+    body:
+      - "Monday 21 October 1805, off Cape Trafalgar on the Atlantic coast of Spain. The combined French and Spanish fleet under Vice-admiral Villeneuve came out of Cádiz on the 19th and 20th and steered west, then south for the Straits. Through the night British frigates shadowed it with blue lights, rockets and guns."
+      - "Nelson's fleet wore back at four in the morning and steers north by east under easy sail, the ships in no particular order about the Victory and the Royal Sovereign. At daylight the fleets see each other: \"At 6 observed the Enemy bearing E. by S., distance 10 or 11 miles\" (Victory's log). The wind is a light breeze from west-north-west, \"accompanied by a heavy westerly swell\" (James)."
+    facts:
+      - [British, "27 of the line, 4 frigates, the schooner Pickle and the cutter Entreprenante; 2,148 guns in the line; about 17,000 men"]
+      - [Combined fleet, "33 of the line (18 French, 15 Spanish), 5 frigates and 2 brigs; 2,640 guns in the line; about 26,000 men"]
+      - [Sun, "rises 06:27, sets 17:32 (local apparent time)"]
+  - t: 1805-10-21T06:50   # chronology B4, B6; positions 2, 4
+    title: Two columns
+    view: { center: [-6.5000, 36.0900], size_km: [30, 20] }
+    body:
+      - "Between ten past six and twenty to seven the Victory signals the fleet to form the order of sailing in two columns and to prepare for battle, then to bear up for the enemy. The two columns head east-north-east under all sail, studding sails set, at two or three knots: Nelson's to the north, Collingwood's to the south."
+      - "It is the plan of Nelson's memorandum of 9 October in its main lines: Collingwood is to have \"the entire direction of his Line\" against the enemy's rear, while Nelson holds the centre and van. \"No Captain can do very wrong if he places his Ship alongside that of an Enemy.\""
+  - t: 1805-10-21T08:00   # chronology B7, B8
+    title: Wear together
+    view: { center: [-6.4500, 36.1000], size_km: [26, 17] }
+    body:
+      - "About eight o'clock Villeneuve signals his fleet to wear together and form the line on the larboard tack in reversed order, heading north for Cádiz: \"mon seul objet était de garantir l'arrière-garde des efforts de la totalité des forces de l'ennemi\" (my only object was to protect the rear from the whole enemy force). Gravina's squadron of observation, which had led, now falls in at the rear."
+      - "In the light air the turn takes two hours. \"Il faisait très petit frais\", Captain Magendie of the Bucentaure explains: the swell on the beam threw the ships to leeward. The British frigate Euryalus sees the British headmost ships 8 or 9 miles from the enemy's centre."
+  - t: 1805-10-21T10:00   # chronology B7, B8; positions 2
+    title: A crescent
+    view: { center: [-6.4200, 36.1100], size_km: [18, 12] }
+    body:
+      - "\"It was near 10 a.m. before the manoeuvre was completed\": the combined line is \"curved or crescent-like\", the ships \"two, and in a few cases three, deep\" (James), lying to or nearly so and drifting to leeward, waiting for the attack."
+      - "The British come down at a walking pace: \"The fastest ships were doing a little over three knots, the slower ones about two\" (Corbett). About 9.40 Nelson tells the Téméraire and the Leviathan to go ahead of the Victory; neither gets there, and he keeps the lead. Collingwood orders his column into a line of bearing, which is never correctly formed."
+  - t: 1805-10-21T11:30   # chronology B9
+    title: Prepare to anchor
+    view: { center: [-6.4100, 36.1200], size_km: [12, 8] }
+    body:
+      - "\"At 11.0 we were about three miles from the enemy\" (Browne, an officer of the Victory). At half past eleven the Victory signals the fleet to prepare to anchor at the close of day; the frigates repeat Nelson's message: \"I intend to push or go through the end of the enemy's line to prevent them from getting into Cadiz.\""
+  - t: 1805-10-21T11:45   # chronology B10, B11
+    title: England expects
+    view: { center: [-6.4150, 36.1220], size_km: [9, 6] }
+    body:
+      - "\"Mr. Pasco, I wish to say to the Fleet, England confides that every man will do his duty.\" The flag lieutenant asks leave to put \"expects\", which is in the signal book's vocabulary, where \"confides\" must be spelt out: \"That will do, Pasco, make it directly.\" The fleet cheers."
+      - "Then signal No. 16, engage the enemy more closely, goes up at the Victory's topgallant masthead, \"and there it remained until shot away\" (Pasco)."
+  - t: 1805-10-21T12:00   # chronology B12; time-of-day 5
+    title: The first shots
+    view: { center: [-6.3950, 36.1220], size_km: [6, 4] }
+    body:
+      - "The Fougueux opens fire on the Royal Sovereign, which is far ahead of her column, then the Santa Ana joins in. The British ships hoist white ensigns, with Union jacks in the rigging; the Spanish hang a large wooden cross from the spanker boom."
+      - "The ships' clocks disagree by up to an hour and a quarter for this first shot. The map's clock is set by it: noon, local apparent time."
+  - t: 1805-10-21T12:10   # chronology B13, B14; forces 6
+    title: Collingwood breaks the line
+    view: { center: [-6.3880, 36.1180], size_km: [3, 2] }
+    body:
+      - "The Royal Sovereign passes close under the Santa Ana's stern and fires into it with guns double-shotted, raking the Fougueux with her other broadside, then ranges up alongside the Spanish three-decker so close that their lower sails touch. \"Rotherham, what would Nelson give to be here!\""
+      - "For a quarter of an hour by James's account she fights alone, fired on also by the Fougueux, San Leandro, San Justo and Indomptable, until the Belleisle comes up. The logs of ships placed to see do not bear out the long isolation (Jackson)."
+  - t: 1805-10-21T12:20   # chronology B14, B15
+    title: Under fire
+    view: { center: [-6.3980, 36.1260], size_km: [6, 4] }
+    body:
+      - "The Bucentaure fires a shot at the Victory, which falls short; then \"the whole van, or at least seven or eight of the weathermost ships\", open on her (James). Going scarcely a knot and a half, she cannot reply. Scott, Nelson's secretary, is killed beside Hardy; one double-headed shot kills eight marines on the poop. \"This is too warm work, Hardy, to last long.\""
+      - "Down to the south Collingwood's ships come into action one after another: the Belleisle, Mars, Tonnant and Bellerophon, then the Colossus, Revenge and Achille. \"The smoke soon became so thick that more of the management of other ships could not be distinguished\" (Collingwood)."
+  - t: 1805-10-21T12:50   # chronology B16, B17
+    title: Into the cabin windows
+    view: { center: [-6.3830, 36.1320], size_km: [1.6, 1.1] }
+    body:
+      - "The Victory opens fire at about half past twelve. Hardy tells Nelson that the line is too close to pass without running on board a ship: \"it does not signify which we run on board of; go on board which you please; take your choice.\""
+      - "She bears away under the Bucentaure's stern. Her 68-pounder carronade, loaded with a round shot and a keg of 500 musket balls, fires into the flagship's cabin windows, followed by her whole larboard broadside. By her officers' count the Bucentaure loses \"nearly 400 men\" and 20 guns dismounted. The French Neptune rakes the Victory's bows."
+  - t: 1805-10-21T13:00   # chronology B18; forces: Victory, Téméraire, Neptune, Leviathan, Conqueror
+    title: Aboard the Redoutable
+    view: { center: [-6.3830, 36.1310], size_km: [2.5, 1.7] }
+    body:
+      - "Captain Lucas has closed the Redoutable up on the Bucentaure's stern, and the Victory runs foul of her. The two ships drop alongside each other, held by a studding-sail boom-iron hooked into the Redoutable's fore topsail, and fall off from the wind together; musketry and grenades rain down from the Redoutable's tops."
+      - "The Téméraire steers clear of the Victory and opens on the Santísima Trinidad; the Neptune, Leviathan and Conqueror follow through the gap astern of the Bucentaure, each raking her as she passes."
+  - t: 1805-10-21T13:20   # chronology B19; people: Nelson
+    title: Nelson falls
+    view: { center: [-6.3815, 36.1325], size_km: [1.2, 0.8] }
+    body:
+      - "Walking the quarterdeck with Hardy, Nelson is shot by a musket ball from the Redoutable's mizen top, about fifteen yards off. \"They have done for me at last, Hardy … my backbone is shot through.\" He is carried below to the cockpit, his face covered with his handkerchief."
+      - "The sources put the shot at about 1.15 (Beatty and the Victory's log) to 1.25 (James); the map shows it at 13:20."
+  - t: 1805-10-21T14:00   # chronology B20, B22; people: Villeneuve, Lucas
+    title: The Bucentaure strikes
+    view: { center: [-6.3810, 36.1320], size_km: [2, 1.4] }
+    body:
+      - "About 1.35 the Redoutable's men try to board the Victory's near-empty deck and are beaten off; minutes later the Téméraire falls on board her other side, and a broadside puts \"plus de 200\" out of action. The Redoutable strikes, 300 of her 643 men killed."
+      - "The Bucentaure, dismasted by the Conqueror, strikes to her. \"To whom have I the honour of surrendering?\" Villeneuve asks the Conqueror's marine officer, Captain Atcherley. The British logs put it between 1.42 (Spartiate) and 2.5 (Conqueror); the French, whose afternoon times run an hour and a half to two hours later, have it at about four. The map shows it at 14:00."
+  - t: 1805-10-21T14:15   # chronology B21, B24; forces: Santa Ana, Fougueux
+    title: Prizes
+    view: { center: [-6.3820, 36.1240], size_km: [3, 2] }
+    body:
+      - "The Fougueux, drifting out of the smoke, falls alongside the Téméraire, which now lies with a prize on either side; her men board and take her. Down the line the Santa Ana, her masts gone, strikes to the Royal Sovereign, which has lost her own main and mizen masts and is scarcely manageable."
+      - "An officer from the Victory comes on board the Royal Sovereign to tell Collingwood that Nelson is badly wounded."
+  - t: 1805-10-21T14:30   # chronology B23, B25, B27; people: Churruca, Cisneros
+    title: The Trinidad and the San Juan
+    view: { center: [-6.3850, 36.1250], size_km: [6, 4] }
+    body:
+      - "The Santísima Trinidad, the four-decker, has lost her masts to the Neptune and Conqueror and lies silent. The British logs have her strike about now; when the Africa sends a boat, her officer answers \"Non, non\" and points to Dumanoir's ships, and the Spanish account has her fight on until four. The Prince takes possession only that evening."
+      - "In the rear the San Juan Nepomuceno, fought by five British ships in turn, hails her surrender. Commodore Churruca has been mortally wounded: \"It is nothing — go on firing!\" by the account Pérez Galdós retold."
+      - "Up to the north the allied van begins to wear at last, answering Villeneuve's signal of 1.50 for ships not engaged to come into action, with boats towing their heads round in the calm."
+  - t: 1805-10-21T15:15   # chronology B25, B26; people: Dumanoir
+    title: Dumanoir to windward
+    view: { center: [-6.3930, 36.1420], size_km: [5, 3.4] }
+    body:
+      - "Rear-admiral Dumanoir in the Formidable, followed only by the Duguay-Trouin, Mont-Blanc and Scipion, passes to windward of the British centre firing at long range. The Minotaur and Spartiate cross his bows, raking at pistol shot, and heave to between him and the British admirals."
+      - "Of the rest of the van, the Intrépide and the Neptuno go to the fight; Captain Valdés, asked where he is going, answers \"Au feu !\". The Rayo, San Francisco de Asís and Héros run to leeward towards Gravina."
+  - t: 1805-10-21T15:30   # chronology B26, B28, B29, B30
+    title: The rally
+    view: { center: [-6.3900, 36.1100], size_km: [7, 4.6] }
+    body:
+      - "In the rear Admiral Gravina's left arm is shattered as the Dreadnought fires her last broadside into the Príncipe de Asturias. He hoists the signal for a general rally, preparatory to a withdrawal to Cádiz, and the ships of the rear begin to bear up to leeward to join their frigates."
+      - "Collingwood signals the fleet to come to the wind in succession on the larboard tack. Dumanoir's four stand away to the south: \"tenir le vent … et porter au Sud\"."
+  - t: 1805-10-21T16:30   # chronology B32, B33; people: Nelson, Hardy
+    title: Nelson dies
+    view: { center: [-6.3750, 36.1270], size_km: [3, 2] }
+    body:
+      - "In the Victory's cockpit Hardy has twice come down with news, the second time \"fourteen or fifteen having surrendered\": \"That is well, but I bargained for twenty … Anchor, Hardy, anchor!\" Nelson dies \"at thirty minutes past four o'clock\" by Beatty and the Victory's log. Collingwood's journal, and Beatty's own two hours and forty-five minutes from the wound, put it nearer four: the time is uncertain by about half an hour either way."
+      - "To the south the French Achille is burning from her fore-top, her fire engine destroyed by shot. A broadside from the Prince cuts the burning mast in two, and it falls on the boats in her waist."
+  - t: 1805-10-21T17:00   # chronology B31, B34
+    title: The last to strike
+    view: { center: [-6.3780, 36.1420], size_km: [3, 2] }
+    body:
+      - "The Neptuno, cut off by the Minotaur and Spartiate, strikes, the last Spanish ship to do so. The Intrépide, fought by the Africa, Orion and others, strikes too, the last of the French: \"la moitié de mon équipage tué ou blessé\" (Infernet)."
+      - "The firing dies away: \"At 5.30, the firing ceased\" (Mars), about 17:20 on the map's clock."
+  - t: 1805-10-21T17:40   # chronology B32, B36
+    title: The Achille blows up
+    view: { center: [-6.3700, 36.1220], size_km: [2.5, 1.7] }
+    body:
+      - "Eight minutes after sunset the burning Achille blows up \"with a tremendous explosion\" (Britannia). Nine logs give times from 5.10 to 6.15. The Prince's boats have saved 140 of her men, the Pickle and the Entreprenante more; about 200 are saved of some 700. One of them is Jeannette, a woman of the crew, picked up from the water."
+  - t: 1805-10-21T17:45   # chronology B34, B35
+    title: Collingwood's flag
+    view: { center: [-6.3700, 36.1280], size_km: [5, 3.4] }
+    body:
+      - "Collingwood, now in command, shifts his flag to the Euryalus, \"the Sovereign being without masts could not make my signals\", and orders the ships near him to take the prizes in tow. He does not anchor."
+    facts:
+      - [Taken or destroyed, "18 allied ships of the line, 9 French (one burnt) and 9 Spanish (James)"]
+      - [Escaped, "11 to Cádiz with Gravina; 4 to the south with Dumanoir"]
+      - [British losses, "449 killed and 1,241 wounded (James)"]
+  - t: 1805-10-21T19:00   # chronology B29, B36-B38
+    title: Night
+    view: { center: [-6.3500, 36.1100], size_km: [30, 20] }
+    body:
+      - "A moonless night. The Thémis tows the Príncipe de Asturias towards Cádiz at the head of Gravina's ships; Dumanoir's four are away to the south. Nelson's last order, to anchor, is not obeyed: the fleet stands off on the starboard tack with its prizes in tow on the heavy swell."
+      - "In the night the wind rises. In the gale of the next days the Redoutable founders and most of the prizes are lost, scuttled or retaken; only four reach Gibraltar."
+
+weather:
+  text: "Light west-north-westerly breeze at dawn, dying to light airs from the west by noon; a heavy westerly ground-swell, the forerunner of a gale. Hazy, part cloudy, the sun out at noon; powder smoke hung over the lines in the calm until about a quarter to five."
+  source: "Logs and journals (Jackson, Logs of the Great Sea Fights ii, 1900); James iii. 389-397 (1902); Corbett, Campaign of Trafalgar p. 377 (1910); research/notes/weather.md"
+  wind: { from: 275, kmh: 6 }
+  haze:
+    - { t: 1805-10-21T06:00, amount: 0.3 }
+    - { t: 1805-10-21T11:00, amount: 0.2 }
+    - { t: 1805-10-21T12:30, amount: 0.45 }
+    - { t: 1805-10-21T15:30, amount: 0.45 }
+    - { t: 1805-10-21T16:45, amount: 0.25 }
+    - { t: 1805-10-21T18:00, amount: 0.35 }
+  sun:
+    - { t: 1805-10-21T06:00, amount: 0.55 }
+    - { t: 1805-10-21T11:00, amount: 0.7 }
+    - { t: 1805-10-21T13:00, amount: 0.75 }
+    - { t: 1805-10-21T17:00, amount: 0.6 }
+  fires:
+    # the French Achille burning (notes/weather.md 4; chronology B32), at her place in research/units.mjs as she drifts
+    - { name: The Achille burning, at: [-6.3740, 36.1187], radius_m: 60, from: 1805-10-21T16:00, until: 1805-10-21T16:20, text: "On fire in her fore-top, without the means of putting it out, her engine destroyed by shot (James)." }
+    - { name: The Achille burning, at: [-6.3727, 36.1190], radius_m: 60, from: 1805-10-21T16:20, until: 1805-10-21T16:40, text: "A broadside from the Prince cuts the burning mast in two; it falls on the boats in her waist (James)." }
+    - { name: The Achille burning, at: [-6.3715, 36.1194], radius_m: 60, from: 1805-10-21T16:40, until: 1805-10-21T17:00, text: "\"wrapt in flames\"; the boats of the Prince, Pickle and Entreprenante saving her men (Britannia, Prince)." }
+    - { name: The Achille burning, at: [-6.3702, 36.1198], radius_m: 60, from: 1805-10-21T17:00, until: 1805-10-21T17:20, text: "\"all firing ceased except from the Achille\" (Britannia)." }
+    - { name: The Achille burning, at: [-6.3690, 36.1201], radius_m: 60, from: 1805-10-21T17:20, until: 1805-10-21T17:40, text: "Blows up about 17:40 by the map's clock; nine logs give 5.10 to 6.15." }
+
+notes:
+  - "Times are local apparent time at the battle (`utc_offset` −00:09). Every ship kept her own clock, and the logs differ by up to an hour and a quarter for the first shot; the map's clock is the British fleet's, set so that the Fougueux's first shot at the Royal Sovereign falls at noon, each log shifted by its own offset (research/notes/time-of-day.md 5–6). The French and Spanish afternoon times run about an hour and a half to two hours later than the British and are used for order rather than time. Where sources disagree the moment says so: the Bucentaure's surrender (13:42–14:05 by the British logs, about four by the French), the Santísima Trinidad's (struck about 14:30 by the British logs, about four by the Spanish account, taken possession of that evening) and Nelson's death (16:30 by Beatty and the Victory's log, nearer 16:00 by Collingwood's journal)."
+  - "The battle's place is uncertain. The ships' noon fixes, their bearings of Cape Trafalgar and their latitudes, corrected for the compass variation of 20° west, scatter over about 12 by 12 nautical miles. The map puts the Bucentaure at noon at 36° 08′ N, 6° 23′ W, 17 nautical miles west of the cape, from Magendie's observed latitude, the Prince's latitude and the cape bearing east by south in the Victory's, Neptune's and Polyphemus's logs; it could be about 4 nautical miles further east or west and 3 north or south (research/notes/positions.md 1). All courses and bearings in the logs are by compass and have been turned 20° to the west for the map."
+  - "The approach is modelled: both columns steer 70° true from the 06:50 positions, the Victory at about 1.9 knots and the Royal Sovereign at 2.1, slowing to a knot and a half near the line; the ships of each column are spread about their flagship at dawn and in line from about 09:30, the slow ones dropping back to their noon places (positions.md 4–5). The order of the columns is Collingwood's noon list and James's diagram as forces.md 2.1 gives them; within each column it is approximate, since \"the line of bearing was never correctly formed by either division\"."
+  - "The allied line at noon follows forces.md 3, from Prigny's plan and the French and Spanish reports, laid along the anchor points of positions.md 5; the ships the sources put out of line (the Neptune, San Leandro, San Justo, Indomptable and the ships doubled in the rear) are set to leeward by estimate. From 12:30 the whole mêlée drifts east-north-east at about 6 metres a minute (a fifth of a knot) on the swell. That is slower than the half to one knot of positions.md 4 and leaves the Defence's 18:00 fix, 15 km east of the noon line, unfollowed: at the faster rate the ships would leave the anchor points of 14:30–17:00, which the map keeps."
+  - "Ship-to-ship duels, their order and times are from the logs as tabled in chronology.md and forces.md, shifted to the map's clock; where a ship's own log is the only source the time is less sure. Places within the mêlée are estimated to keep ships that fought each other alongside and others apart: alongside means 20–30 m between centres. Ships are drawn to scale, as long as their gun decks and as wide as their beam. A ship that struck is drawn captured from the time she struck, including those that sank or were retaken in the gale of the following days; the Achille is drawn destroyed after she blew up. Dumanoir's course after 17:00 and the paths of Gravina's ships toward Cádiz are estimated from the anchor table and the bearings in the logs."
+  - "Strengths are crews: the Redoutable's from her procès-verbal, the others the complements in the sources and Wikipedia's tables; the French frigates' (330) and brigs' (120) crews are not given in the notes and are round estimates. Total British crews come to about 17,000 and allied to about 26,000."
+  - "The coast, depths and shoals are from Copernicus and EMODnet elevation and bathymetry and OpenStreetMap; the towers, towns and capes are placed from research/notes/topography.md."
+sources:
+  - { title: "T. Sturges Jackson (ed.), Logs of the Great Sea Fights, vol. 2 (Navy Records Society 1900) (Internet Archive)", url: "https://archive.org/details/logsofgreatseafi02jack" }
+  - { title: "Sir Nicholas Harris Nicolas (ed.), The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, vol. 7 (1846) (Internet Archive)", url: "https://archive.org/details/in.ernet.dli.2015.181263" }
+  - { title: "William Beatty, Authentic Narrative of the Death of Lord Nelson (1807) (Internet Archive)", url: "https://archive.org/details/b22036611_0001" }
+  - { title: "Cuthbert Collingwood, A Selection from the Public and Private Correspondence (1829) (Internet Archive)", url: "https://archive.org/details/selectionfrompub00colluoft" }
+  - { title: "William James, The Naval History of Great Britain, vol. 3 (1902 ed.) (Internet Archive)", url: "https://archive.org/details/navalhistoryofg03jame" }
+  - { title: "William James, The Naval History of Great Britain, vol. 4 (1902 ed.) (Internet Archive)", url: "https://archive.org/details/navalhistoryofgr04jameuoft" }
+  - { title: "William Laird Clowes, The Royal Navy: A History, vol. 5 (1900) (Internet Archive)", url: "https://archive.org/details/royalnavyhistory05clowuoft" }
+  - { title: "Julian S. Corbett, The Campaign of Trafalgar (1910) (Internet Archive)", url: "https://archive.org/details/cu31924027923410" }
+  - { title: "Édouard Desbrière, La campagne maritime de 1805: Trafalgar (1907) (Internet Archive)", url: "https://archive.org/details/la-campagne-maritime-de-1805" }
+  - { title: "Edward Fraser, The Enemy at Trafalgar (1906) (Internet Archive)", url: "https://archive.org/details/enemyattrafalgar00frasuoft" }
+  - { title: "José Ferrer de Couto, Historia del combate naval de Trafalgar (1851) (Internet Archive)", url: "https://archive.org/details/historiadelcomba00ferr" }
+  - { title: "Hugo O'Donnell, the allied forces at Trafalgar, Cuadernos Monográficos del Instituto de Historia y Cultura Naval 48 (2005)", url: "https://armada.defensa.gob.es/archivo/mardigitalrevistas/cuadernosihcn/48cuaderno/cap05.pdf" }
+  - { title: "Battle of Trafalgar (Wikipedia)", url: "https://en.wikipedia.org/wiki/Battle_of_Trafalgar" }
+  - { title: "Battle of Trafalgar order of battle (Wikipedia)", url: "https://en.wikipedia.org/wiki/Battle_of_Trafalgar_order_of_battle" }
+  - { title: "Bataille de Trafalgar (French Wikipedia)", url: "https://fr.wikipedia.org/wiki/Bataille_de_Trafalgar" }
+  - { title: "Ordre de bataille de la bataille de Trafalgar (French Wikipedia)", url: "https://fr.wikipedia.org/wiki/Ordre_de_bataille_de_la_bataille_de_Trafalgar" }
+  - { title: "Batalla de Trafalgar (Spanish Wikipedia)", url: "https://es.wikipedia.org/wiki/Batalla_de_Trafalgar" }
+  - { title: "EMODnet Bathymetry, digital terrain model", url: "https://emodnet.ec.europa.eu/en/bathymetry" }
+  - { title: "Copernicus DEM GLO-30 (ESA)", url: "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" }
+  - { title: "OpenStreetMap (ODbL)", url: "https://www.openstreetmap.org/" }
