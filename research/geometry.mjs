@@ -45,8 +45,8 @@ const poly = (rings) => raw(`[${rings.map(ring).join(', ')}]`);
 // pushed out (the coast meets the frame only to the north and east).
 const tolDeg = (2 * G.CELL) / G.kx;
 const push = ([lon, lat]) => [
-  Math.abs(lon - frame.w) < tolDeg ? frame.w - 1 : Math.abs(lon - frame.e) < tolDeg && lat < 36.17 ? frame.e + 0.15 : lon,
-  Math.abs(lat - frame.s) < tolDeg ? frame.s - 0.6 : Math.abs(lat - frame.n) < tolDeg ? frame.n + 0.08 : lat,
+  Math.abs(lon - frame.w) < tolDeg ? frame.w - 0.25 : Math.abs(lon - frame.e) < tolDeg && lat < 36.17 ? frame.e + 0.15 : lon,
+  Math.abs(lat - frame.s) < tolDeg ? frame.s - 0.12 : Math.abs(lat - frame.n) < tolDeg ? frame.n + 0.08 : lat,
 ];
 const seaRings = G.polygons(sea, 5, 30).map((p) => [p[0].map(push), ...p.slice(1)]).flat();
 const features = [], areas = [], excludes = [];
