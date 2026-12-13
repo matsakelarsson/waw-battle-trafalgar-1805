@@ -945,14 +945,26 @@ P('duff', 'George Duff', 'Captain of the Mars', 'gb', [['05:45', 'mars'], ['13:1
 P('cooke', 'John Cooke', 'Captain of the Bellerophon', 'gb', [['05:45', 'bellerophon'], ['13:11', 'bellerophon']], [
   E('13:11', 'killed', 'Killed by musketry from the Aigle, six minutes after the master (people.md).', 'bellerophon'),
 ]);
-P('villeneuve', 'Pierre-Charles Villeneuve', 'Vice-admiral, commander-in-chief of the combined fleet; in the Bucentaure', 'fr', [['05:45', 'bucentaure'], ['14:15', 'bucentaure'], ['15:15', at('mars', '15:15').map((v, i) => (v + at('bucentaure', '15:15')[i]) / 2)], ['16:15', 'mars'], ['19:00', 'mars']], [
+// The Conqueror's boat takes Villeneuve and Magendie off the Bucentaure at 14:15
+// and, not finding the Conqueror in the smoke, puts them aboard the Mars at 16:15
+// (chronology B22). Its course is not known: drawn as a slow, even pull from the
+// one ship to the other over the two hours, not a dash at the end of them.
+const BOAT = (() => {
+  const a = at('bucentaure', '14:20'), b = at('mars', '16:10'), out = [];
+  for (let k = 0; k <= 22; k++) {
+    const m = 860 + k * 5, f = k / 22;
+    out.push([`${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`, [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]]);
+  }
+  return out;
+})();
+P('villeneuve', 'Pierre-Charles Villeneuve', 'Vice-admiral, commander-in-chief of the combined fleet; in the Bucentaure', 'fr', [['05:45', 'bucentaure'], ['14:15', 'bucentaure'], ...BOAT, ['16:15', 'mars'], ['19:00', 'mars']], [
   E('08:00', 'command', 'Signals the fleet to wear together and form the line on the larboard tack in reversed order: "mon seul objet était de garantir l\'arrière-garde" (chronology B7).', 'bucentaure'),
   E('13:50', 'command', 'Signals the ships not engaged to come into action, his last act of command (chronology B25; people.md).', 'bucentaure'),
   E('14:00', 'captured', 'The Bucentaure strikes. To Captain Atcherley of the Conqueror\'s marines: "To whom have I the honour of surrendering?" — "To Captain Pellew of the Conqueror" (people.md; chronology B22).', 'bucentaure'),
   E('14:15', 'action', 'Taken off with Magendie and Prigny in the Conqueror\'s boat, which cannot find the Conqueror in the smoke (chronology B22).', 'bucentaure'),
   E('16:15', 'arrives', 'Put aboard the Mars: "the French Commander-in-Chief, Admiral Villeneuve, with Captain of the fleet and retinue, came on board" (chronology B22).', 'mars'),
 ]);
-P('magendie', 'Jean-Jacques Magendie', 'Captain of the Bucentaure', 'fr', [['05:45', 'bucentaure'], ['14:15', 'bucentaure'], ['15:15', at('mars', '15:15').map((v, i) => (v + at('bucentaure', '15:15')[i]) / 2)], ['16:15', 'mars'], ['19:00', 'mars']], [
+P('magendie', 'Jean-Jacques Magendie', 'Captain of the Bucentaure', 'fr', [['05:45', 'bucentaure'], ['14:15', 'bucentaure'], ...BOAT, ['16:15', 'mars'], ['19:00', 'mars']], [
   E('13:00', 'wounded', 'Wounded by a splinter; the time is not given (people.md).', 'bucentaure'),
   E('14:00', 'captured', 'Strikes "après trois heures et un quart de combat"; taken to the Mars with Villeneuve: "Fortune de la guerre", his third capture (people.md).', 'bucentaure'),
 ]);
