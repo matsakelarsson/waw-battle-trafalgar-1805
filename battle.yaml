@@ -137,7 +137,7 @@ units:
       - { t: "1805-10-21T12:55", at: [-6.38611, 36.16269], facing: 344, frontage_m: 15, depth_m: 56, state: moving, note: "Ghosting north, with no enemy to engage (chronology B25)." }
       - { t: "1805-10-21T14:30", at: [-6.38194, 36.16692], facing: 344, frontage_m: 15, depth_m: 56, state: moving, note: "Wears late, \"su socorro llegó tarde\", and runs to leeward (forces: Rayo; chronology B25)." }
       - { t: "1805-10-21T15:00", at: [-6.37778, 36.16217], facing: 129, frontage_m: 15, depth_m: 56, state: engaged, note: "The Britannia engages her (forces: Rayo)." }
-      - { t: "1805-10-21T15:30", at: [-6.37222, 36.15857], facing: 87, frontage_m: 15, depth_m: 56, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T15:30", at: [-6.37222, 36.15857], facing: 344, frontage_m: 15, depth_m: 56, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T15:56", at: [-6.35932, 36.15905], facing: 66, frontage_m: 15, depth_m: 56, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.31202, 36.17649], facing: 40, frontage_m: 15, depth_m: 56, state: moving }
   - id: formidable
@@ -232,7 +232,7 @@ units:
       - { t: "1805-10-21T12:55", at: [-6.38195, 36.14963], facing: 351, frontage_m: 15, depth_m: 55, state: moving, note: "Ghosting north, with no enemy to engage (chronology B25)." }
       - { t: "1805-10-21T14:30", at: [-6.37778, 36.15386], facing: 351, frontage_m: 15, depth_m: 55, state: moving, note: "Hardly engaged; runs to leeward (forces: San Francisco de Asís; chronology B25)." }
       - { t: "1805-10-21T15:00", at: [-6.37445, 36.15136], facing: 117, frontage_m: 15, depth_m: 55, state: engaged, note: "The Britannia engages her briefly (forces: San Francisco de Asís)." }
-      - { t: "1805-10-21T15:15", at: [-6.37222, 36.15046], facing: 87, frontage_m: 15, depth_m: 55, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T15:15", at: [-6.37222, 36.15046], facing: 351, frontage_m: 15, depth_m: 55, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T15:39", at: [-6.36039, 36.15090], facing: 61, frontage_m: 15, depth_m: 55, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.31265, 36.17279], facing: 40, frontage_m: 15, depth_m: 55, state: moving }
   - id: san-agustin
@@ -342,14 +342,15 @@ units:
       - { t: "1805-10-21T13:00", at: [-6.37779, 36.13281], facing: 350, frontage_m: 15, depth_m: 60, state: engaged, note: "Rakes the Victory's bows, then the Téméraire (chronology B17; forces: Neptune)." }
       - { t: "1805-10-21T13:50", at: [-6.37466, 36.13373], facing: 350, frontage_m: 15, depth_m: 60, state: engaged }
       - { t: "1805-10-21T14:10", at: [-6.37485, 36.12707], facing: 180, frontage_m: 15, depth_m: 60, state: engaged }
-      - { t: "1805-10-21T14:30", at: [-6.37493, 36.11789], facing: 270, frontage_m: 15, depth_m: 60, state: engaged, note: "Across the Belleisle's bow (forces: Belleisle)." }
-      - { t: "1805-10-21T14:35", at: [-6.37461, 36.11798], facing: 270, frontage_m: 15, depth_m: 60, state: engaged }
+      - { t: "1805-10-21T14:30", at: [-6.37493, 36.11789], facing: 175, frontage_m: 15, depth_m: 60, state: engaged, note: "Across the Belleisle's bow (forces: Belleisle)." }
+      - { t: "1805-10-21T14:35", at: [-6.37461, 36.11798], facing: 170, frontage_m: 15, depth_m: 60, state: engaged }
       - { t: "1805-10-21T15:05", at: [-6.37029, 36.10916], facing: 195, frontage_m: 15, depth_m: 60, state: engaged }
       - { t: "1805-10-21T15:40", at: [-6.37477, 36.09539], facing: 237, frontage_m: 15, depth_m: 60, state: engaged }
       - { t: "1805-10-21T16:05", at: [-6.38431, 36.09045], facing: 300, frontage_m: 15, depth_m: 60, state: engaged, note: "With the Príncipe de Asturias and San Justo against the Revenge and Thunderer (forces: Neptune)." }
       - { t: "1805-10-21T16:15", at: [-6.38368, 36.09063], facing: 300, frontage_m: 15, depth_m: 60, state: moving, note: "Recalled by Gravina (forces: Neptune)." }
-      - { t: "1805-10-21T17:13", at: [-6.35450, 36.09170], facing: 18, frontage_m: 15, depth_m: 60, state: moving }
-      - { t: "1805-10-21T19:00", at: [-6.34012, 36.12847], facing: 40, frontage_m: 15, depth_m: 60, state: moving }
+      - { t: "1805-10-21T16:29", at: [-6.38281, 36.09089], facing: 90, frontage_m: 15, depth_m: 60, state: moving }
+      - { t: "1805-10-21T17:27", at: [-6.35362, 36.09196], facing: 17, frontage_m: 15, depth_m: 60, state: moving }
+      - { t: "1805-10-21T19:00", at: [-6.34145, 36.12400], facing: 40, frontage_m: 15, depth_m: 60, state: moving }
   - id: redoutable
     side: fr
     name: "Redoutable (74), Captain Jean-Jacques-Étienne Lucas"
@@ -393,7 +394,7 @@ units:
       - { t: "1805-10-21T12:30", at: [-6.38205, 36.12073], facing: 10, frontage_m: 15, depth_m: 50, state: engaged }
       - { t: "1805-10-21T13:30", at: [-6.37680, 36.12273], facing: 10, frontage_m: 15, depth_m: 50, state: engaged, note: "Fires on the mêlée about the Victory and Bucentaure (forces: San Leandro)." }
       - { t: "1805-10-21T14:30", at: [-6.37304, 36.12384], facing: 10, frontage_m: 15, depth_m: 50, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.36126, 36.12427], facing: 87, frontage_m: 15, depth_m: 50, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T16:00", at: [-6.36126, 36.12427], facing: 10, frontage_m: 15, depth_m: 50, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T16:32", at: [-6.35707, 36.12443], facing: 36, frontage_m: 15, depth_m: 50, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.31813, 36.16743], facing: 40, frontage_m: 15, depth_m: 50, state: moving }
   - id: san-justo
@@ -415,7 +416,7 @@ units:
       - { t: "1805-10-21T12:30", at: [-6.37918, 36.11866], facing: 10, frontage_m: 15, depth_m: 53, state: engaged }
       - { t: "1805-10-21T13:30", at: [-6.37346, 36.12002], facing: 10, frontage_m: 15, depth_m: 53, state: engaged }
       - { t: "1805-10-21T14:00", at: [-6.37159, 36.12058], facing: 10, frontage_m: 15, depth_m: 53, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.36004, 36.12101], facing: 87, frontage_m: 15, depth_m: 53, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T16:00", at: [-6.36004, 36.12101], facing: 10, frontage_m: 15, depth_m: 53, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T16:29", at: [-6.35725, 36.12111], facing: 32, frontage_m: 15, depth_m: 53, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.32202, 36.16682], facing: 40, frontage_m: 15, depth_m: 53, state: moving }
   - id: indomptable
@@ -437,7 +438,7 @@ units:
       - { t: "1805-10-21T12:30", at: [-6.37974, 36.11459], facing: 10, frontage_m: 15, depth_m: 59, state: engaged }
       - { t: "1805-10-21T13:30", at: [-6.37402, 36.11507], facing: 10, frontage_m: 15, depth_m: 59, state: engaged }
       - { t: "1805-10-21T14:00", at: [-6.37214, 36.11562], facing: 10, frontage_m: 15, depth_m: 59, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.36018, 36.11607], facing: 87, frontage_m: 15, depth_m: 59, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T16:00", at: [-6.36018, 36.11607], facing: 10, frontage_m: 15, depth_m: 59, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T16:30", at: [-6.35719, 36.11618], facing: 31, frontage_m: 15, depth_m: 59, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.32303, 36.16261], facing: 40, frontage_m: 15, depth_m: 59, state: moving }
   - id: santa-ana
@@ -481,6 +482,7 @@ units:
       - { t: "1805-10-21T12:50", at: [-6.38517, 36.11468], facing: 25, frontage_m: 15, depth_m: 56, state: engaged }
       - { t: "1805-10-21T13:00", at: [-6.38332, 36.11558], facing: 60, frontage_m: 15, depth_m: 56, state: engaged, note: "Runs aboard the Belleisle (forces: Belleisle)." }
       - { t: "1805-10-21T13:20", at: [-6.38206, 36.11595], facing: 60, frontage_m: 15, depth_m: 56, state: engaged }
+      - { t: "1805-10-21T13:56", at: [-6.37921, 36.13223], facing: 70, frontage_m: 15, depth_m: 56, state: engaged }
       - { t: "1805-10-21T14:10", at: [-6.37604, 36.13317], facing: 80, frontage_m: 15, depth_m: 56, state: engaged, note: "Falls alongside the Téméraire's starboard side (chronology B21)." }
       - { t: "1805-10-21T14:15", at: [-6.37572, 36.13326], facing: 80, frontage_m: 15, depth_m: 56, state: captured, note: "Boarded and taken by the Téméraire's men; Captain Baudoin mortally wounded (chronology B21; forces: Fougueux)." }
       - { t: "1805-10-21T19:00", at: [-6.35787, 36.13853], facing: 80, frontage_m: 15, depth_m: 56, state: captured }
@@ -584,8 +586,8 @@ units:
       - { t: "1805-10-21T10:00", at: [-6.39917, 36.08666], facing: 32, frontage_m: 15, depth_m: 56, state: moving, note: "On the larboard tack, in the reversed order: a ragged crescent, two and three deep, lying a point or more off the wind (chronology B7)." }
       - { t: "1805-10-21T12:00", at: [-6.39254, 36.10171], facing: 32, frontage_m: 15, depth_m: 56, state: moving }
       - { t: "1805-10-21T12:30", at: [-6.39254, 36.10171], facing: 32, frontage_m: 15, depth_m: 56, state: engaged }
-      - { t: "1805-10-21T12:50", at: [-6.38575, 36.10865], facing: 30, frontage_m: 15, depth_m: 56, state: engaged, note: "Fouls the Bellerophon, yards locked; grenades from her tops (forces: Aigle)." }
-      - { t: "1805-10-21T13:40", at: [-6.38261, 36.10957], facing: 30, frontage_m: 15, depth_m: 56, state: engaged, note: "Drops astern of the Bellerophon (forces: Bellerophon)." }
+      - { t: "1805-10-21T12:50", at: [-6.38355, 36.11130], facing: 30, frontage_m: 15, depth_m: 56, state: engaged, note: "Fouls the Bellerophon, yards locked; grenades from her tops (forces: Aigle)." }
+      - { t: "1805-10-21T13:40", at: [-6.38042, 36.11222], facing: 30, frontage_m: 15, depth_m: 56, state: engaged, note: "Drops astern of the Bellerophon (forces: Bellerophon)." }
       - { t: "1805-10-21T14:10", at: [-6.37874, 36.10139], facing: 30, frontage_m: 15, depth_m: 56, state: engaged, note: "Engaged by the Revenge in passing (forces: Revenge)." }
       - { t: "1805-10-21T15:30", at: [-6.37372, 36.10287], facing: 30, frontage_m: 15, depth_m: 56, state: captured, note: "Strikes to the Defiance (forces: Aigle, Defiance; James about 15:30). \"les deux tiers de l'équipage hors de combat\"." }
       - { t: "1805-10-21T19:00", at: [-6.36057, 36.10675], facing: 30, frontage_m: 15, depth_m: 56, state: captured }
@@ -608,7 +610,7 @@ units:
       - { t: "1805-10-21T12:40", at: [-6.39352, 36.09986], facing: 32, frontage_m: 15, depth_m: 53, state: engaged, note: "Fires on the Bellerophon and the Achille (forces: Montañés)." }
       - { t: "1805-10-21T12:55", at: [-6.39258, 36.10014], facing: 32, frontage_m: 15, depth_m: 53, state: engaged, note: "\"in less than a quarter of an hour the Montanez sheered off\" (forces: Montañés)." }
       - { t: "1805-10-21T13:30", at: [-6.38513, 36.09839], facing: 60, frontage_m: 15, depth_m: 53, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.36377, 36.09918], facing: 87, frontage_m: 15, depth_m: 53, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T16:00", at: [-6.36377, 36.09918], facing: 60, frontage_m: 15, depth_m: 53, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T16:59", at: [-6.35537, 36.09949], facing: 18, frontage_m: 15, depth_m: 53, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.33859, 36.14092], facing: 40, frontage_m: 15, depth_m: 53, state: moving }
   - id: argonauta
@@ -671,7 +673,7 @@ units:
       - { t: "1805-10-21T13:10", at: [-6.39583, 36.09573], facing: 32, frontage_m: 15, depth_m: 56, state: engaged }
       - { t: "1805-10-21T13:40", at: [-6.38895, 36.09543], facing: 60, frontage_m: 15, depth_m: 56, state: engaged, note: "Draws off to leeward; the Hermione flies her number with the signal to engage (forces: Argonaute)." }
       - { t: "1805-10-21T15:15", at: [-6.38300, 36.09718], facing: 60, frontage_m: 15, depth_m: 56, state: moving, note: "Leaves the line (forces: Argonaute)." }
-      - { t: "1805-10-21T15:30", at: [-6.37719, 36.09740], facing: 87, frontage_m: 15, depth_m: 56, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
+      - { t: "1805-10-21T15:30", at: [-6.37719, 36.09740], facing: 60, frontage_m: 15, depth_m: 56, state: moving, note: "Bears away to join Gravina's rally and make for Cádiz (chronology B29)." }
       - { t: "1805-10-21T16:20", at: [-6.35782, 36.09811], facing: 22, frontage_m: 15, depth_m: 56, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.33103, 36.15154], facing: 40, frontage_m: 15, depth_m: 56, state: moving }
   - id: san-ildefonso
@@ -901,10 +903,10 @@ units:
       - { t: "1805-10-21T13:22", at: [-6.37997, 36.13362], facing: 85, frontage_m: 15, depth_m: 53, state: engaged }
       - { t: "1805-10-21T13:40", at: [-6.37684, 36.13517], facing: 350, frontage_m: 15, depth_m: 53, state: engaged, note: "Rakes the Santísima Trinidad (forces: Leviathan)." }
       - { t: "1805-10-21T14:20", at: [-6.37367, 36.13492], facing: 20, frontage_m: 15, depth_m: 53, state: engaged, note: "Chases the Neptune (F) away (forces: Leviathan)." }
-      - { t: "1805-10-21T14:50", at: [-6.37299, 36.14137], facing: 170, frontage_m: 15, depth_m: 53, state: engaged }
-      - { t: "1805-10-21T15:00", at: [-6.37236, 36.14155], facing: 170, frontage_m: 15, depth_m: 53, state: engaged, note: "Runs aboard the San Agustín; Lieutenant Baldwin boards and takes her. Raked in passing by the Intrépide (forces: Leviathan)." }
-      - { t: "1805-10-21T15:30", at: [-6.37048, 36.14211], facing: 170, frontage_m: 15, depth_m: 53, state: moving }
-      - { t: "1805-10-21T19:00", at: [-6.35733, 36.14599], facing: 170, frontage_m: 15, depth_m: 53, state: moving }
+      - { t: "1805-10-21T14:50", at: [-6.37299, 36.14137], facing: 350, frontage_m: 15, depth_m: 53, state: engaged }
+      - { t: "1805-10-21T15:00", at: [-6.37236, 36.14155], facing: 350, frontage_m: 15, depth_m: 53, state: engaged, note: "Runs aboard the San Agustín; Lieutenant Baldwin boards and takes her. Raked in passing by the Intrépide (forces: Leviathan)." }
+      - { t: "1805-10-21T15:30", at: [-6.37048, 36.14211], facing: 350, frontage_m: 15, depth_m: 53, state: moving }
+      - { t: "1805-10-21T19:00", at: [-6.35733, 36.14599], facing: 350, frontage_m: 15, depth_m: 53, state: moving }
   - id: conqueror
     side: gb
     name: "Conqueror (74), Captain Israel Pellew"
@@ -1206,13 +1208,13 @@ units:
       - { t: "1805-10-21T10:30", at: [-6.46353, 36.08880], facing: 71, frontage_m: 15, depth_m: 51, state: moving }
       - { t: "1805-10-21T11:30", at: [-6.42457, 36.09957], facing: 72, frontage_m: 15, depth_m: 51, state: moving }
       - { t: "1805-10-21T12:00", at: [-6.40891, 36.10382], facing: 69, frontage_m: 15, depth_m: 51, state: moving }
-      - { t: "1805-10-21T12:20", at: [-6.39841, 36.10704], facing: 69, frontage_m: 15, depth_m: 51, state: engaged, note: "Opens fire (chronology table)." }
-      - { t: "1805-10-21T12:45", at: [-6.38528, 36.11108], facing: 100, frontage_m: 15, depth_m: 51, state: engaged, note: "Passes under the Monarca's stern (forces: Bellerophon)." }
-      - { t: "1805-10-21T13:00", at: [-6.38533, 36.10893], facing: 30, frontage_m: 15, depth_m: 51, state: engaged, note: "Runs foul of the Aigle, yards locked; fired on by the Montañés, Swiftsure (F) and Bahama (forces: Bellerophon)." }
-      - { t: "1805-10-21T13:11", at: [-6.38464, 36.10914], facing: 30, frontage_m: 15, depth_m: 51, state: engaged, note: "Captain Cooke killed; Lieutenant Cumby takes command (people: Cooke)." }
-      - { t: "1805-10-21T13:45", at: [-6.38251, 36.10977], facing: 30, frontage_m: 15, depth_m: 51, state: engaged, note: "The Monarca strikes to her \"for the last time\" (forces: Monarca)." }
-      - { t: "1805-10-21T14:50", at: [-6.37844, 36.11097], facing: 30, frontage_m: 15, depth_m: 51, state: moving }
-      - { t: "1805-10-21T19:00", at: [-6.36278, 36.11559], facing: 30, frontage_m: 15, depth_m: 51, state: moving }
+      - { t: "1805-10-21T12:20", at: [-6.39843, 36.10707], facing: 69, frontage_m: 15, depth_m: 51, state: engaged, note: "Opens fire (chronology table)." }
+      - { t: "1805-10-21T12:45", at: [-6.38534, 36.11114], facing: 83, frontage_m: 15, depth_m: 51, state: engaged, note: "Passes under the Monarca's stern (forces: Bellerophon)." }
+      - { t: "1805-10-21T13:00", at: [-6.38333, 36.11134], facing: 30, frontage_m: 15, depth_m: 51, state: engaged, note: "Runs foul of the Aigle, yards locked; fired on by the Montañés, Swiftsure (F) and Bahama (forces: Bellerophon)." }
+      - { t: "1805-10-21T13:11", at: [-6.38264, 36.11155], facing: 30, frontage_m: 15, depth_m: 51, state: engaged, note: "Captain Cooke killed; Lieutenant Cumby takes command (people: Cooke)." }
+      - { t: "1805-10-21T13:45", at: [-6.38051, 36.11218], facing: 30, frontage_m: 15, depth_m: 51, state: engaged, note: "The Monarca strikes to her \"for the last time\" (forces: Monarca)." }
+      - { t: "1805-10-21T14:50", at: [-6.37644, 36.11338], facing: 30, frontage_m: 15, depth_m: 51, state: moving }
+      - { t: "1805-10-21T19:00", at: [-6.36078, 36.11800], facing: 30, frontage_m: 15, depth_m: 51, state: moving }
   - id: colossus
     side: gb
     name: "Colossus (74), Captain James Nicoll Morris"
@@ -1320,10 +1322,10 @@ units:
       - { t: "1805-10-21T12:00", at: [-6.43419, 36.08946], facing: 71, frontage_m: 15, depth_m: 56, state: moving }
       - { t: "1805-10-21T13:15", at: [-6.38662, 36.10280], facing: 60, frontage_m: 15, depth_m: 56, state: engaged, note: "A heavy sailer, late; engages the San Juan Nepomuceno (chronology B27; forces: Dreadnought)." }
       - { t: "1805-10-21T14:15", at: [-6.38141, 36.10474], facing: 32, frontage_m: 15, depth_m: 56, state: engaged, note: "Runs aboard the San Juan Nepomuceno and takes her (forces: Dreadnought)." }
-      - { t: "1805-10-21T14:30", at: [-6.38047, 36.10502], facing: 32, frontage_m: 15, depth_m: 56, state: engaged }
-      - { t: "1805-10-21T15:20", at: [-6.39157, 36.09187], facing: 20, frontage_m: 15, depth_m: 56, state: engaged, note: "Fires on the Príncipe de Asturias: her last broadside shatters Gravina's arm (chronology B28)." }
-      - { t: "1805-10-21T15:30", at: [-6.39094, 36.09205], facing: 20, frontage_m: 15, depth_m: 56, state: moving }
-      - { t: "1805-10-21T19:00", at: [-6.37779, 36.09594], facing: 20, frontage_m: 15, depth_m: 56, state: moving }
+      - { t: "1805-10-21T14:35", at: [-6.38016, 36.10511], facing: 210, frontage_m: 15, depth_m: 56, state: engaged }
+      - { t: "1805-10-21T15:20", at: [-6.39157, 36.09187], facing: 220, frontage_m: 15, depth_m: 56, state: engaged, note: "Fires on the Príncipe de Asturias: her last broadside shatters Gravina's arm (chronology B28)." }
+      - { t: "1805-10-21T15:30", at: [-6.39094, 36.09205], facing: 220, frontage_m: 15, depth_m: 56, state: moving }
+      - { t: "1805-10-21T19:00", at: [-6.37779, 36.09594], facing: 220, frontage_m: 15, depth_m: 56, state: moving }
   - id: swiftsure
     side: gb
     name: "Swiftsure (74), Captain William Gordon Rutherfurd"
@@ -1342,7 +1344,7 @@ units:
       - { t: "1805-10-21T11:30", at: [-6.45122, 36.08443], facing: 74, frontage_m: 15, depth_m: 53, state: moving }
       - { t: "1805-10-21T12:00", at: [-6.43756, 36.08754], facing: 57, frontage_m: 15, depth_m: 53, state: moving }
       - { t: "1805-10-21T14:30", at: [-6.39026, 36.11212], facing: 65, frontage_m: 15, depth_m: 53, state: moving }
-      - { t: "1805-10-21T15:25", at: [-6.37526, 36.11782], facing: 330, frontage_m: 15, depth_m: 53, state: engaged, note: "Passes astern of the Belleisle, cheered, and engages the Achille (F) (forces: Swiftsure)." }
+      - { t: "1805-10-21T15:25", at: [-6.37526, 36.11782], facing: 45, frontage_m: 15, depth_m: 53, state: engaged, note: "Passes astern of the Belleisle, cheered, and engages the Achille (F) (forces: Swiftsure)." }
       - { t: "1805-10-21T15:35", at: [-6.37508, 36.11711], facing: 30, frontage_m: 15, depth_m: 53, state: engaged }
       - { t: "1805-10-21T16:05", at: [-6.37320, 36.11766], facing: 30, frontage_m: 15, depth_m: 53, state: moving, note: "The Achille (F) ceases firing and catches fire; she hauls off (forces: Swiftsure; chronology B32)." }
       - { t: "1805-10-21T16:25", at: [-6.36950, 36.11740], facing: 160, frontage_m: 15, depth_m: 53, state: moving }
@@ -1430,7 +1432,8 @@ units:
       - { t: "1805-10-21T11:30", at: [-6.47003, 36.07375], facing: 77, frontage_m: 15, depth_m: 54, state: moving }
       - { t: "1805-10-21T12:00", at: [-6.45778, 36.07605], facing: 76, frontage_m: 15, depth_m: 54, state: moving }
       - { t: "1805-10-21T15:15", at: [-6.40077, 36.08772], facing: 40, frontage_m: 15, depth_m: 54, state: engaged, note: "The last to arrive: two broadsides into the Príncipe de Asturias (forces: Prince)." }
-      - { t: "1805-10-21T15:50", at: [-6.39191, 36.10279], facing: 36, frontage_m: 15, depth_m: 54, state: engaged }
+      - { t: "1805-10-21T15:50", at: [-6.39191, 36.10279], facing: 29, frontage_m: 15, depth_m: 54, state: engaged }
+      - { t: "1805-10-21T16:20", at: [-6.37980, 36.12023], facing: 91, frontage_m: 15, depth_m: 54, state: engaged }
       - { t: "1805-10-21T16:30", at: [-6.37608, 36.12020], facing: 120, frontage_m: 15, depth_m: 54, state: engaged, note: "A broadside into the burning Achille (F) cuts her mast in two; the flaming wreck falls on the boats in her waist (chronology B32)." }
       - { t: "1805-10-21T16:40", at: [-6.37545, 36.12038], facing: 120, frontage_m: 15, depth_m: 54, state: moving, note: "Lowers her boats to save the Achille's men: 140 saved (chronology B32)." }
       - { t: "1805-10-21T17:45", at: [-6.37138, 36.12159], facing: 120, frontage_m: 15, depth_m: 54, state: moving }
@@ -1463,6 +1466,8 @@ units:
     commander: blackwood
     track:
       - { t: "1805-10-21T05:45", at: [-6.51301, 36.12900], facing: 250, frontage_m: 11, depth_m: 44, state: moving, note: "Between the fleets: \"the body of the enemy's fleet ESE 5 or 6 miles. English fleet WSW\" (positions.md 2)." }
+      - { t: "1805-10-21T07:38", at: [-6.58050, 36.08548], facing: 140, frontage_m: 11, depth_m: 44, state: moving }
+      - { t: "1805-10-21T07:48", at: [-6.57693, 36.08203], facing: 70, frontage_m: 11, depth_m: 44, state: moving }
       - { t: "1805-10-21T08:00", at: [-6.56904, 36.08436], facing: 70, frontage_m: 11, depth_m: 44, state: moving, note: "On the Victory's larboard quarter; Blackwood aboard the flagship (people: Blackwood)." }
       - { t: "1805-10-21T12:00", at: [-6.41167, 36.13034], facing: 70, frontage_m: 11, depth_m: 44, state: moving, note: "Blackwood goes back to her as the shot begins to pass over (people: Blackwood)." }
       - { t: "1805-10-21T13:00", at: [-6.40145, 36.12307], facing: 60, frontage_m: 11, depth_m: 44, state: moving, note: "Repeats Collingwood's signals (people: Blackwood)." }
@@ -1503,6 +1508,8 @@ units:
     strength: 273
     track:
       - { t: "1805-10-21T05:45", at: [-6.50554, 36.11711], facing: 250, frontage_m: 11, depth_m: 45, state: moving, note: "With the Euryalus, watching the allies (forces: Sirius)." }
+      - { t: "1805-10-21T07:38", at: [-6.57989, 36.09158], facing: 140, frontage_m: 11, depth_m: 45, state: moving }
+      - { t: "1805-10-21T07:48", at: [-6.57632, 36.08813], facing: 70, frontage_m: 11, depth_m: 45, state: moving }
       - { t: "1805-10-21T08:00", at: [-6.56843, 36.09046], facing: 70, frontage_m: 11, depth_m: 45, state: moving }
       - { t: "1805-10-21T12:00", at: [-6.41220, 36.13898], facing: 70, frontage_m: 11, depth_m: 45, state: moving }
       - { t: "1805-10-21T13:00", at: [-6.41034, 36.13749], facing: 60, frontage_m: 11, depth_m: 45, state: moving, note: "To windward of the centre (forces 2.3)." }
@@ -1551,7 +1558,7 @@ units:
       - { t: "1805-10-21T10:00", at: [-6.37580, 36.14332], facing: 349, frontage_m: 11, depth_m: 47, state: moving, note: "On the larboard tack, in the reversed order: a ragged crescent, two and three deep, lying a point or more off the wind (chronology B7)." }
       - { t: "1805-10-21T12:00", at: [-6.36897, 36.15837], facing: 349, frontage_m: 11, depth_m: 47, state: moving, note: "To leeward of Dumanoir's squadron, repeating signals (forces 3)." }
       - { t: "1805-10-21T14:30", at: [-6.36239, 36.16505], facing: 349, frontage_m: 11, depth_m: 47, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.35587, 36.16528], facing: 87, frontage_m: 11, depth_m: 47, state: moving, note: "The frigates and brigs follow Gravina towards Cádiz (chronology B29)." }
+      - { t: "1805-10-21T16:00", at: [-6.35587, 36.16528], facing: 349, frontage_m: 11, depth_m: 47, state: moving, note: "The frigates and brigs follow Gravina towards Cádiz (chronology B29)." }
       - { t: "1805-10-21T16:15", at: [-6.35478, 36.16532], facing: 82, frontage_m: 11, depth_m: 47, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.30742, 36.17041], facing: 40, frontage_m: 11, depth_m: 47, state: moving }
   - id: hortense
@@ -1571,7 +1578,7 @@ units:
       - { t: "1805-10-21T12:00", at: [-6.36556, 36.13063], facing: 358, frontage_m: 11, depth_m: 49, state: moving, note: "To leeward of the line, repeating signals (forces 3)." }
       - { t: "1805-10-21T12:30", at: [-6.36556, 36.13063], facing: 358, frontage_m: 11, depth_m: 49, state: moving }
       - { t: "1805-10-21T14:30", at: [-6.35804, 36.13285], facing: 358, frontage_m: 11, depth_m: 49, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.35152, 36.13309], facing: 87, frontage_m: 11, depth_m: 49, state: moving }
+      - { t: "1805-10-21T16:00", at: [-6.35152, 36.13309], facing: 358, frontage_m: 11, depth_m: 49, state: moving }
       - { t: "1805-10-21T16:15", at: [-6.35044, 36.13313], facing: 43, frontage_m: 11, depth_m: 49, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.31171, 36.16627], facing: 40, frontage_m: 11, depth_m: 49, state: moving }
   - id: furet
@@ -1591,7 +1598,7 @@ units:
       - { t: "1805-10-21T12:00", at: [-6.36445, 36.12612], facing: 358, frontage_m: 8, depth_m: 32, state: moving, note: "To leeward of the line, repeating signals (forces 3)." }
       - { t: "1805-10-21T12:30", at: [-6.36445, 36.12612], facing: 358, frontage_m: 8, depth_m: 32, state: moving }
       - { t: "1805-10-21T14:30", at: [-6.35693, 36.12834], facing: 358, frontage_m: 8, depth_m: 32, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.35041, 36.12858], facing: 87, frontage_m: 8, depth_m: 32, state: moving }
+      - { t: "1805-10-21T16:00", at: [-6.35041, 36.12858], facing: 358, frontage_m: 8, depth_m: 32, state: moving }
       - { t: "1805-10-21T16:15", at: [-6.34932, 36.12862], facing: 39, frontage_m: 8, depth_m: 32, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.31599, 36.16213], facing: 40, frontage_m: 8, depth_m: 32, state: moving }
   - id: rhin
@@ -1611,7 +1618,7 @@ units:
       - { t: "1805-10-21T12:00", at: [-6.36720, 36.11698], facing: 14, frontage_m: 11, depth_m: 47, state: moving, note: "Abreast of the Santa Ana, seen repeating signals by the Royal Sovereign (forces 3)." }
       - { t: "1805-10-21T12:30", at: [-6.36720, 36.11698], facing: 14, frontage_m: 11, depth_m: 47, state: moving }
       - { t: "1805-10-21T14:30", at: [-6.35969, 36.11920], facing: 14, frontage_m: 11, depth_m: 47, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.35317, 36.11943], facing: 87, frontage_m: 11, depth_m: 47, state: moving }
+      - { t: "1805-10-21T16:00", at: [-6.35317, 36.11943], facing: 14, frontage_m: 11, depth_m: 47, state: moving }
       - { t: "1805-10-21T16:15", at: [-6.35208, 36.11947], facing: 34, frontage_m: 11, depth_m: 47, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.32028, 36.15799], facing: 40, frontage_m: 11, depth_m: 47, state: moving }
   - id: hermione
@@ -1631,7 +1638,7 @@ units:
       - { t: "1805-10-21T12:00", at: [-6.37379, 36.10579], facing: 29, frontage_m: 11, depth_m: 49, state: moving, note: "To leeward of the line, repeating signals (forces 3)." }
       - { t: "1805-10-21T12:30", at: [-6.37379, 36.10579], facing: 29, frontage_m: 11, depth_m: 49, state: moving }
       - { t: "1805-10-21T14:30", at: [-6.36627, 36.10801], facing: 29, frontage_m: 11, depth_m: 49, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.35932, 36.10828], facing: 87, frontage_m: 11, depth_m: 49, state: moving }
+      - { t: "1805-10-21T16:00", at: [-6.35932, 36.10828], facing: 29, frontage_m: 11, depth_m: 49, state: moving }
       - { t: "1805-10-21T16:17", at: [-6.35800, 36.10833], facing: 31, frontage_m: 11, depth_m: 49, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.32456, 36.15385], facing: 40, frontage_m: 11, depth_m: 49, state: moving }
   - id: themis
@@ -1671,7 +1678,7 @@ units:
       - { t: "1805-10-21T12:00", at: [-6.38930, 36.08473], facing: 32, frontage_m: 8, depth_m: 29, state: moving, note: "To leeward of the line, repeating signals (forces 3)." }
       - { t: "1805-10-21T12:30", at: [-6.38930, 36.08473], facing: 32, frontage_m: 8, depth_m: 29, state: moving }
       - { t: "1805-10-21T14:30", at: [-6.38178, 36.08695], facing: 32, frontage_m: 8, depth_m: 29, state: moving }
-      - { t: "1805-10-21T16:00", at: [-6.36532, 36.08756], facing: 87, frontage_m: 8, depth_m: 29, state: moving }
+      - { t: "1805-10-21T16:00", at: [-6.36532, 36.08756], facing: 32, frontage_m: 8, depth_m: 29, state: moving }
       - { t: "1805-10-21T16:52", at: [-6.35581, 36.08791], facing: 19, frontage_m: 8, depth_m: 29, state: moving }
       - { t: "1805-10-21T19:00", at: [-6.33683, 36.13141], facing: 40, frontage_m: 8, depth_m: 29, state: moving }
 
@@ -1817,7 +1824,7 @@ people:
       - { t: "1805-10-21T05:45", with: bellerophon }
       - { t: "1805-10-21T13:11", with: bellerophon }
     events:
-      - { t: "1805-10-21T13:11", kind: killed, text: "Killed by musketry from the Aigle, six minutes after the master (people.md).", at: [-6.38464, 36.10914] }
+      - { t: "1805-10-21T13:11", kind: killed, text: "Killed by musketry from the Aigle, six minutes after the master (people.md).", at: [-6.38264, 36.11155] }
   - id: villeneuve
     name: "Pierre-Charles Villeneuve"
     role: "Vice-admiral, commander-in-chief of the combined fleet; in the Bucentaure"

@@ -332,10 +332,10 @@ go('leviathan', [
   ['13:12', L(-180, -75), 90], ['13:22', L(10, -75), 85],
   ['13:40', L(190, 60), 350, 'engaged', 'Rakes the Santísima Trinidad (forces: Leviathan).'],
   ['14:20', L(250, -50), 20, 'engaged', 'Chases the Neptune (F) away (forces: Leviathan).'],
-  ['14:50', L(142, 604), 170, 'engaged'],
-  ['15:00', L(142, 604), 170, 'engaged', 'Runs aboard the San Agustín; Lieutenant Baldwin boards and takes her. Raked in passing by the Intrépide (forces: Leviathan).'],
-  ['15:30', L(142, 604), 170, 'moving'],
-  ['19:00', L(142, 604), 170],
+  ['14:50', L(142, 604), 350, 'engaged'],
+  ['15:00', L(142, 604), 350, 'engaged', 'Runs aboard the San Agustín; Lieutenant Baldwin boards and takes her. Raked in passing by the Intrépide (forces: Leviathan).'],
+  ['15:30', L(142, 604), 350, 'moving'],
+  ['19:00', L(142, 604), 350],
 ]);
 column('conqueror', 4, 'W', 0.6, 0, '13:00');
 go('conqueror', [
@@ -452,14 +452,17 @@ go('tonnant', [
   ['19:00', L(-760, -3045), 29],
 ]);
 LEE('bellerophon', 4, 1.1);
+// Under the Monarca's stern, then luffing up on her lee quarter, where the Aigle runs foul of her starboard bow with
+// her larboard quarter (James p. 413).
+const BEL = add(add(NOON.monarca, mul(dir(116), 90)), mul(dir(206), 40)), AIG = add(add(BEL, mul(dir(116), 26)), mul(dir(26), 30));
 go('bellerophon', [
   ['12:20', null, null, 'engaged', 'Opens fire (chronology table).'],
-  ['12:45', L(-260, -2500), 100, 'engaged', 'Passes under the Monarca\'s stern (forces: Bellerophon).'],
-  ['13:00', L(-349, -2769), 30, 'engaged', 'Runs foul of the Aigle, yards locked; fired on by the Montañés, Swiftsure (F) and Bahama (forces: Bellerophon).'],
-  ['13:11', L(-349, -2769), 30, 'engaged', 'Captain Cooke killed; Lieutenant Cumby takes command (people: Cooke).'],
-  ['13:45', L(-349, -2769), 30, 'engaged', 'The Monarca strikes to her "for the last time" (forces: Monarca).'],
-  ['14:50', L(-349, -2769), 30, 'moving'],
-  ['19:00', L(-349, -2769), 30],
+  ['12:45', L(...add(NOON.monarca, mul(dir(206), 75))), null, 'engaged', 'Passes under the Monarca\'s stern (forces: Bellerophon).'],
+  ['13:00', L(...BEL), 30, 'engaged', 'Runs foul of the Aigle, yards locked; fired on by the Montañés, Swiftsure (F) and Bahama (forces: Bellerophon).'],
+  ['13:11', L(...BEL), 30, 'engaged', 'Captain Cooke killed; Lieutenant Cumby takes command (people: Cooke).'],
+  ['13:45', L(...BEL), 30, 'engaged', 'The Monarca strikes to her "for the last time" (forces: Monarca).'],
+  ['14:50', L(...BEL), 30, 'moving'],
+  ['19:00', L(...BEL), 30],
 ]);
 LEE('colossus', 5, 1.35);
 go('colossus', [
@@ -498,15 +501,15 @@ LEE('dreadnought', 9, 2.6);
 go('dreadnought', [
   ['13:15', L(-550, -3480), 60, 'engaged', 'A heavy sailer, late; engages the San Juan Nepomuceno (chronology B27; forces: Dreadnought).'],
   ['14:15', L(-419, -3388), 32, 'engaged', 'Runs aboard the San Juan Nepomuceno and takes her (forces: Dreadnought).'],
-  ['14:30', L(-419, -3388), 32, 'engaged'],
-  ['15:20', L(-1700, -4950), 20, 'engaged', 'Fires on the Príncipe de Asturias: her last broadside shatters Gravina\'s arm (chronology B28).'],
-  ['15:30', L(-1700, -4950), 20, 'moving'],
-  ['19:00', L(-1700, -4950), 20],
+  ['14:35', L(-419, -3388), 210, 'engaged'],
+  ['15:20', L(-1700, -4950), 220, 'engaged', 'Fires on the Príncipe de Asturias: her last broadside shatters Gravina\'s arm (chronology B28).'],
+  ['15:30', L(-1700, -4950), 220, 'moving'],
+  ['19:00', L(-1700, -4950), 220],
 ]);
 LEE('swiftsure', 10, 2.8);
 go('swiftsure', [
   ['14:30', L(-1300, -2600)],
-  ['15:25', L(-260, -2080), 330, 'engaged', 'Passes astern of the Belleisle, cheered, and engages the Achille (F) (forces: Swiftsure).'],
+  ['15:25', L(-260, -2080), 45, 'engaged', 'Passes astern of the Belleisle, cheered, and engages the Achille (F) (forces: Swiftsure).'],
   ['15:35', L(-300, -2180), 30, 'engaged'],
   ['16:05', L(-300, -2180), 30, 'moving', 'The Achille (F) ceases firing and catches fire; she hauls off (forces: Swiftsure; chronology B32).'],
   ['16:25', L(-80, -2250), 160], ['19:00', L(-80, -2250), 160],
@@ -537,7 +540,7 @@ go('defence', [
 LEE('prince', 14, 4.0);
 go('prince', [
   ['15:15', L(-2500, -5400), 40, 'engaged', 'The last to arrive: two broadsides into the Príncipe de Asturias (forces: Prince).'],
-  ['15:50', L(-1900, -3800)],
+  ['15:50', L(-1900, -3800)], ['16:20', L(-700 - 280 * Math.sin(rad(95)), -1950 - 280 * Math.cos(rad(95)))],
   ['16:30', L(-700, -1950), 120, 'engaged', 'A broadside into the burning Achille (F) cuts her mast in two; the flaming wreck falls on the boats in her waist (chronology B32).'],
   ['16:40', L(-700, -1950), 120, 'moving', 'Lowers her boats to save the Achille\'s men: 140 saved (chronology B32).'],
   ['17:45', L(-700, -1950), 120],
@@ -632,8 +635,8 @@ go('neptune-fr', [
   ['12:20', N('neptune-fr'), 0, 'engaged', 'Fallen well to leeward of her place, on the Bucentaure\'s lee quarter (forces 3).'],
   ['13:00', L(330, -120), 350, 'engaged', 'Rakes the Victory\'s bows, then the Téméraire (chronology B17; forces: Neptune).'],
   ['13:50', L(330, -120), 350], ['14:10', L(200, -900)],
-  ['14:30', L(80, -1960), 270, 'engaged', 'Across the Belleisle\'s bow (forces: Belleisle).'],
-  ['14:35', L(80, -1960), 270], ['15:05', L(300, -3000)], ['15:40', L(-300, -4600)],
+  ['14:30', L(80, -1960), 175, 'engaged', 'Across the Belleisle\'s bow (forces: Belleisle).'],
+  ['14:35', L(80, -1960), 170], ['15:05', L(300, -3000)], ['15:40', L(-300, -4600)],
   ['16:05', L(-1300, -5200), 300, 'engaged', 'With the Príncipe de Asturias and San Justo against the Revenge and Thunderer (forces: Neptune).'],
   ['16:15', L(-1300, -5200), 300, 'moving', 'Recalled by Gravina (forces: Neptune).'],
 ]);
@@ -662,7 +665,7 @@ go('fougueux', [
   ['12:10', N('fougueux'), HEAD.fougueux, 'engaged', 'Raked by the Royal Sovereign\'s other broadside (chronology B13).'],
   ['12:50', N('fougueux'), HEAD.fougueux],
   ['13:00', L(-167.5, -2031.7), 60, 'engaged', 'Runs aboard the Belleisle (forces: Belleisle).'],
-  ['13:20', L(-167.5, -2031.7), 60],
+  ['13:20', L(-167.5, -2031.7), 60], ['13:56', L(93 - 220 * Math.sin(rad(70)), -223.8 - 220 * Math.cos(rad(70)))],
   ['14:10', L(93, -223.8), 80, 'engaged', 'Falls alongside the Téméraire\'s starboard side (chronology B21).'],
   ['14:15', L(93, -223.8), 80, 'captured', 'Boarded and taken by the Téméraire\'s men; Captain Baudoin mortally wounded (chronology B21; forces: Fougueux).'],
   ['19:00', L(93, -223.8), 80],
@@ -693,8 +696,8 @@ go('bahama', [
 ]);
 go('aigle', [
   ['12:30', N('aigle'), HEAD.aigle, 'engaged'],
-  ['12:50', L(-330, -2780), 30, 'engaged', 'Fouls the Bellerophon, yards locked; grenades from her tops (forces: Aigle).'],
-  ['13:40', L(-330, -2780), 30, 'engaged', 'Drops astern of the Bellerophon (forces: Bellerophon).'],
+  ['12:50', L(...AIG), 30, 'engaged', 'Fouls the Bellerophon, yards locked; grenades from her tops (forces: Aigle).'],
+  ['13:40', L(...AIG), 30, 'engaged', 'Drops astern of the Bellerophon (forces: Bellerophon).'],
   ['14:10', L(-150, -3750), 30, 'engaged', 'Engaged by the Revenge in passing (forces: Revenge).'],
   ['15:30', L(-150, -3750), 30, 'captured', 'Strikes to the Defiance (forces: Aigle, Defiance; James about 15:30). "les deux tiers de l\'équipage hors de combat".'],
   ['19:00', L(-150, -3750), 30],
@@ -781,10 +784,16 @@ FRIG.forEach(([id, name, short, ech, crew, len, of, off], j) => {
   if (van) go(id, [['14:30', W(...add(p, VD('14:30'))), HEAD[of]]]);
   else go(id, [['14:30', L(...p), HEAD[of]]]);
 });
+/** Two points before a frigate falls in with the fleet at time t at place p, on its course (70) at 63 m a minute: she
+ *  runs down to the south of her place, wears (bearing away through south and east, not on the spot) and comes up
+ *  astern of it, so a run to the WSW turns into the fleet's ENE in two bends of about 80°. */
+const wearOnto = (t, p) => { const m = minutes(t), b = add(p, mul(dir(250), 63 * 12)), a = add(b, mul(dir(320), 50 * 10));
+  return [[hhmm(m - 22), W(...a), null], [hhmm(m - 12), W(...b), null]]; };
 // Frigates and crews are Wikipedia's or nominal (forces 2.3, 5); the French frigates' and brigs' crews are not given in the notes:
 // 330 and 120 are left as round figures [estimated].
 go('euryalus', [
   ['05:45', W(-11672, -481), 250, 'moving', 'Between the fleets: "the body of the enemy\'s fleet ESE 5 or 6 miles. English fleet WSW" (positions.md 2).'],
+  ...wearOnto('08:00', add(Vat(minutes('08:00')), mul(dir(295), 400))),
   ['08:00', W(...add(Vat(minutes('08:00')), mul(dir(295), 400))), 70, 'moving', 'On the Victory\'s larboard quarter; Blackwood aboard the flagship (people: Blackwood).'],
   ['12:00', W(...add(V_12, mul(dir(295), 400))), 70, 'moving', 'Blackwood goes back to her as the shot begins to pass over (people: Blackwood).'],
   ['13:00', L(-1800, -1200), 60, 'moving', 'Repeats Collingwood\'s signals (people: Blackwood).'],
@@ -795,6 +804,7 @@ go('euryalus', [
 ]);
 go('sirius', [
   ['05:45', W(-11000, -1800), 250, 'moving', 'With the Euryalus, watching the allies (forces: Sirius).'],
+  ...wearOnto('08:00', add(Vat(minutes('08:00')), mul(dir(340), 900))),
   ['08:00', W(...add(Vat(minutes('08:00')), mul(dir(340), 900))), 70],
   ['12:00', W(...add(V_12, mul(dir(340), 1200))), 70],
   ['13:00', L(-2600, 400), 60, 'moving', 'To windward of the centre (forces 2.3).'], ['19:00', L(-2600, 400), 60],
@@ -827,11 +837,19 @@ const slot = (k, m, frig) => add(add(GHEAD(m), mul(dir(40), -(frig ? 250 + 600 *
 function escape(id, t0, k, frig = false, note = null) {
   // Bear away 600 m and then make for the ship's place in the group at 19:00, at no more than 1.3 knots ("light variable
   // winds", Euryalus at 16:00): a ship too far back for that strings out behind and is short of her place at 19:00.
+  // Lying to, she wears round to the east at 8° a minute (site/battle-time.js, SHIP_TURN) in the second half of the
+  // stretch before t0; where that is too short, she wears where she lies for the rest before bearing away.
   const V = 40, m0 = minutes(t0), p0 = atL(id, t0), p1 = [Math.max(p0[0] + 600, 1000), p0[1]];
-  const m1 = m0 + Math.max(15, Math.ceil(dist(p0, p1) / V)), w1 = add(p1, dr(m1)), goal = slot(k, minutes('19:00'), frig);
+  const before = SHIPS.get(id).pts.filter((p) => p.m < m0 && p.place).at(-1);
+  const f0 = SHIPS.get(id).pts.filter((p) => p.m <= m0 && p.facing != null).at(-1)?.facing ?? 90;
+  const lying = before && dist(at(id, before.t), at(id, t0)) / (m0 - before.m) < 10;
+  const need = Math.ceil(Math.abs((((90 - f0) % 360) + 540) % 360 - 180) / 8) - (lying ? Math.floor((m0 - before.m) / 2) : 0);
+  const mw = m0 + (lying ? Math.max(0, need) : 0);
+  const m1 = mw + Math.max(15, Math.ceil(dist(p0, p1) / V)), w1 = add(p1, dr(m1)), goal = slot(k, minutes('19:00'), frig);
   const f = Math.min(1, V * (minutes('19:00') - m1) / dist(w1, goal));
   go(id, [
-    [t0, null, null, 'moving', note],
+    [t0, null, f0, 'moving', note],
+    ...(mw > m0 ? [[hhmm(mw), L(...p0), 90]] : []),
     [hhmm(m1), L(...p1), null],
     ['19:00', W(...lerp(w1, goal, f)), 40],
   ]);
