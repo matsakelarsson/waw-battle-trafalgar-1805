@@ -1,3 +1,12 @@
 # Findings of tools/check-tracks.mjs this battle means (one per line, as printed after "allow:"),
 # each with the note it is drawn from (research/notes/).
 allies: fr es  # the Combined Fleet
+# Lying to in the light airs, at about 0.3 knots: under sail and hardly moving, a ship drifts sideways
+# between her written places, so her facing is kept rather than turned onto the drift.
+heading san-leandro 12:30
+heading san-justo 12:30
+heading san-justo 14:00
+heading indomptable 12:30
+heading indomptable 14:00
+heading conqueror 15:30
+heading africa 13:45
