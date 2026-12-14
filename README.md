@@ -70,7 +70,7 @@ How the research files fit together: `research/README.md`. The rest is in
 
 ## Licence
 
-GPL-3.0, as World at War. Bathymetry: EMODnet Bathymetry Consortium.
+GPL-3.0, as World at War, with the attribution terms in NOTICE.md. Bathymetry: EMODnet Bathymetry Consortium.
 Elevation: Copernicus GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and
 Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.
 Map data © OpenStreetMap contributors (ODbL).
